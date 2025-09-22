@@ -1,0 +1,218 @@
+/* src/styles/App.css */
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  width: auto;
+  height: auto;
+  background: #ffc107;
+  color: #000;
+  padding: 8px 12px;
+  z-index: 9999;
+  border-radius: 4px;
+}
+
+/* Base */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg, #f3f7fc, #ffffff);
+  color: #0b2545;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(90deg, #0056d6, #007bff);
+  color: white;
+  text-align: center;
+  padding: 24px 12px;
+  border-bottom: 6px solid #0040a0;
+}
+.header .lead {
+  margin: 6px 0 14px;
+  font-size: 1rem;
+  opacity: 0.95;
+}
+
+/* Navigation */
+.main-nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+.main-nav a:focus,
+.main-nav a:hover,
+.main-nav a.active {
+  background: rgba(255, 255, 255, 0.12);
+  outline: 3px solid #ffd54f;
+  outline-offset: 2px;
+}
+
+/* Grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Match card */
+.match-card {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(6, 24, 66, 0.08);
+  border: 2px solid rgba(0, 0, 0, 0.03);
+}
+.match-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.match-card h3 {
+  color: #072c57;
+  margin: 12px 0 6px;
+  font-size: 1.2rem;
+}
+.match-card p {
+  color: #233447;
+  font-size: 0.98rem;
+  line-height: 1.35;
+}
+
+/* Buttons / links */
+a.primary,
+button.primary {
+  display: inline-block;
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+}
+a.primary:focus,
+button.primary:focus,
+a.primary:hover {
+  outline: 3px solid #ffcc00;
+  transform: translateY(-1px);
+}
+
+/* Form */
+.contact-section {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+.form-group {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.form-group label {
+  font-weight: 600;
+}
+.form-group input,
+.form-group textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #cfd8e3;
+  font-size: 1rem;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 3px solid rgba(255, 193, 7, 0.4);
+  border-color: #ffcc00;
+}
+.error {
+  color: #b00020;
+  margin: 6px 0 0;
+}
+
+/* Foco general */
+:focus {
+  outline: none;
+}
+a:focus,
+button:focus,
+input:focus,
+textarea:focus {
+  box-shadow: 0 0 0 4px rgba(255, 193, 7, 0.16);
+}
+
+/* Footer */
+.footer {
+  background: #2d3748;
+  color: white;
+  padding: 14px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* ========================= */
+/* Main content centering */
+main {
+  max-width: 900px; /* Limita el ancho para lectura cómoda */
+  margin: 0 auto; /* Centra horizontalmente */
+  padding: 24px 16px; /* Espaciado interno */
+  text-align: center; /* Centra los textos */
+  line-height: 1.6; /* Mejora legibilidad */
+}
+
+/* Encabezados dentro del main */
+main h2,
+main h3 {
+  color: #072c57;
+  margin-bottom: 16px;
+}
+
+/* Listas dentro del main */
+main ul,
+main ol {
+  text-align: left; /* Mantiene listas alineadas a la izquierda */
+  display: inline-block; /* Para centrar listas dentro del main */
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+/* Párrafos dentro del main */
+main p {
+  color: #233447;
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  main {
+    padding: 16px 12px;
+  }
+
+  main ul,
+  main ol {
+    padding-left: 16px;
+  }
+}
